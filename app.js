@@ -1,4 +1,3 @@
-/* Pelelangan Ikan - versi statis. Port dari app.py + templates/index.html + ikan.js */
 (function () {
   "use strict";
   var KEY = "lelang-ikan-data-v1";
@@ -84,7 +83,6 @@
     setTimeout(pergi, 4800);
   }
 
-  // ---------- AKSI (pengganti route Flask) ----------
   var aksi = {
     daftar: function (kode, fd) {
       var jenis = String(fd.get("jenis") || "").trim(), nelayan = String(fd.get("nelayan") || "").trim();
